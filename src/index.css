@@ -1,0 +1,178 @@
+li{
+    list-style: none;
+}
+
+/* Overall layout */
+.main {
+  background-color: #ffffff;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 30px;
+}
+
+/* Section styling */
+.section-post ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  width: 100%;
+  max-width: 1200px;
+}
+
+/* Card design */
+.section-post li {
+  background-color: #f5f5f5; /* smoke white */
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+  width: calc(33.33% - 24px); /* ✅ 3 cards per row */
+  transition: all 0.3s ease;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* Hover animation for card */
+.section-post li:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0, 128, 255, 0.2);
+  background-color: #f9f9f9;
+}
+
+/* Text inside cards */
+.section-post li h3 {
+  font-size: 1.2rem;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.section-post li p {
+  color: #555;
+  font-size: 0.95rem;
+}
+
+/* Buttons */
+.btn-1, .btn-2 {
+  padding: 8px 14px;
+  margin: 10px 8px 0 0;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Edit button */
+.btn-1 {
+  background-color: #28a745;
+}
+
+.btn-1:hover {
+  background-color: #34d058;
+  box-shadow: 0 0 10px rgba(40, 167, 69, 0.6);
+}
+
+/* Delete button */
+.btn-2 {
+  background-color: #dc3545;
+}
+
+.btn-2:hover {
+  background-color: #ff4c5a;
+  box-shadow: 0 0 10px rgba(220, 53, 69, 0.6);
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .section-post li {
+    width: calc(50% - 24px); /* 2 cards per row on tablets */
+  }
+}
+
+@media (max-width: 768px) {
+  .section-post li {
+    width: 100%; /* 1 card per row on mobile */
+  }
+}
+
+/* ---------- CLEAN TOP FORM STYLE ---------- */
+
+.form {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+/* Make the form align horizontally */
+form {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  width: 100%;
+  max-width: 1000px;
+  background: transparent;
+  padding: 10px 0;
+}
+
+/* Inputs */
+form input {
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  width: 260px;
+  background-color: #fff;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+form input:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 6px rgba(0, 123, 255, 0.4);
+}
+
+/* Add button */
+.btn-3 {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.btn-3:hover {
+  background-color: #0b85ff;
+  box-shadow: 0 0 10px rgba(0, 123, 255, 0.5);
+  transform: translateY(-2px);
+}
+
+/* Responsive behavior */
+@media (max-width: 768px) {
+  form {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  form input {
+    width: 100%;
+  }
+
+  .btn-3 {
+    width: 100%;
+  }
+}
